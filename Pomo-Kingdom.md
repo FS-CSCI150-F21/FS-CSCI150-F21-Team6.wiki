@@ -22,6 +22,7 @@ List of Key Features:
 * Settings Page
 * Items/Achievements Page
 ### Functional:
+* Database
 * User Registration
 * User Login
 * Pomo Timer
