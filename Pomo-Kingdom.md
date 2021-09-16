@@ -27,12 +27,6 @@ List of Key Features:
 * Items/Achievements
 * User Avatar
 * Friend System
-<br />
-Name <br />
-Description: <br />
-Rationale: <br />
-Dependencies: <br />
-*
 ## Technology
 ### Android App:
 Kotlin <br />
