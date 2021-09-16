@@ -2,7 +2,7 @@ _The Pomodoro technique is a productivity technique used to break up focused wor
 <br /> Pomo Kingdom aims to reward these focused intervals with commonly found RPG game elements._
 ## Introduction 
 ### Purpose:
-Pomo Kingdom is a timer that combines the pomodoro technique with RPG elements to make focused learning more fun and interaction. The purpose of this wiki is to function as information documentation of requirements in the development of Pomo Kingdom. The requirements later described in the wiki help create priorities and and act as milestones during the development of the software.
+Pomo Kingdom is a timer that combines the pomodoro technique with RPG elements to make focused learning more fun and interaction. The purpose of this wiki is to function as information documentation of requirements in the development of Pomo Kingdom. The requirements later described in the wiki help create priorities and act as milestones during the development of the software.
 ### Scope:
 ### Definitions:
 
