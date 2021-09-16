@@ -13,8 +13,8 @@ List of Key Features:
 * Having the front-end as both a web app and an android app
 
 ## Requirements
-### UI
-### Functional
+### UI:
+### Functional:
 * ID:<br />
 Name <br />
 Description: <br />
@@ -22,15 +22,15 @@ Rationale: <br />
 Dependencies: <br />
 *
 ## Technology
-### Android App
+### Android App:
 Kotlin <br />
 Android Studio
-### Web App
+### Web App:
 React <br />
 Javascript<br />
 CSS <br />
 HTML<br />
-### Backend
+### Backend:
 PHP?<br />
 MongoDB?<br />
 Express/Node?<br />
