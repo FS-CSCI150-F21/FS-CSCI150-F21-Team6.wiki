@@ -13,7 +13,14 @@ List of Key Features:
 * Having the front-end as both a web app and an android app
 
 ## Requirements
-
+### UI
+### Functional
+* ID:<br />
+Name <br />
+Description: <br />
+Rationale: <br />
+Dependencies: <br />
+*
 ## Technology
 ### Android App
 Kotlin
