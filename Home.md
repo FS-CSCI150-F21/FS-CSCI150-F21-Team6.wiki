@@ -1,5 +1,6 @@
-Pomodoro Timer- CSCI 150 Fall 2021 Project
-
+# Pomo Kingdom
+_Pomodoro is a productivity technique used to break up focused work into timed intervals. Pomo Kingdom aims to reward these focused intervals with commonly found RPG game elements._
+## Introduction
 
 List of Key Features:
 
@@ -9,9 +10,20 @@ List of Key Features:
 * Database that stores all of this data(account info, items gained, etc.)
 * Having the front-end as both a web app and an android app
 
+## Requirements
 
-
-Technologies Used:
-Kotlin(for android app),Android Studio,HTML,CSS,Javascript,PHP
+## Technology
+### Android App
+Kotlin
+Android Studio
+### Web App
+React
+Javascript
+CSS 
+HTML
+### Backend
+PHP?
+MongoDB?
+Express/Node?
 
 
