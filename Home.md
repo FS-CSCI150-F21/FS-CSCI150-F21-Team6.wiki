@@ -23,16 +23,16 @@ Dependencies: <br />
 *
 ## Technology
 ### Android App
-Kotlin
+Kotlin <br />
 Android Studio
 ### Web App
-React
-Javascript
-CSS 
-HTML
+React <br />
+Javascript<br />
+CSS <br />
+HTML<br />
 ### Backend
-PHP?
-MongoDB?
-Express/Node?
+PHP?<br />
+MongoDB?<br />
+Express/Node?<br />
 
 
