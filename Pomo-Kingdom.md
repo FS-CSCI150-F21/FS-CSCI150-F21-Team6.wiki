@@ -14,9 +14,31 @@ List of Key Features:
 
 ## Requirements
 ### UI: 
-Login<br/>
+* User Registration Page
+<br/>
+* User Login Page
+<br/>
+* Main Page with Timer
+<br/>
+* Settings Page
+<br/>
+* Items/Achievements Page
+<br/>
 ### Functional:
-* ID:<br />
+* User Registration
+<br />
+* User Login
+<br />
+* Pomo Timer
+<br />
+* User levelup/experience system
+<br />
+* Items/Achievements
+<br />
+* User Avatar
+<br />
+* Friend System
+<br />
 Name <br />
 Description: <br />
 Rationale: <br />
