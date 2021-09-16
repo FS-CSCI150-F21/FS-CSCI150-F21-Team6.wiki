@@ -13,8 +13,7 @@ List of Key Features:
 * Having the front-end as both a web app and an android app
 
 ## Requirements
-### UI: 
-<br/>Login
+### UI: <br/>Login
 ### Functional:
 * ID:<br />
 Name <br />
