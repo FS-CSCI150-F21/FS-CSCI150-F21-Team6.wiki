@@ -20,6 +20,7 @@ List of Key Features:
 * User Login Page
 * Main Page with Timer
 * Settings Page
+* Charcter Stats Page
 * Items/Achievements Page
 ### Functional:
 * Database
