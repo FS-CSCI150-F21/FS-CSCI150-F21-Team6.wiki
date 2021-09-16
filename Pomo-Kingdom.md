@@ -20,14 +20,14 @@ List of Key Features:
 * User Login Page
 * Main Page with Timer
 * Settings Page
-* Charcter Stats Page
+* Character Stats Page
 * Items/Achievements Page
 ### Functional:
 * Database
 * User Registration
 * User Login
 * Pomo Timer
-* User levelup/experience system
+* User level-up/experience system
 * Items/Achievements
 * User Avatar
 * Friend System
