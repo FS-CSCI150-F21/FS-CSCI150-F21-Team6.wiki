@@ -39,10 +39,35 @@ The clients will be the website that we create and the android app. Both of thes
 * User Registration
 * User Login
 * Pomo Timer
-* User level-up/experience system
-* Items/Achievements
 * User Avatar
+* * FR5
+* * Description: The user avatar includes all of the game-related components of the user’s profile. This would include the user’s level, health, inventory, equipped gear, achievement progress, and more. The database will be used to store all of this information, and everything will be account-bound. The user avatar is essentially the foundation on which many of the game mechanics will be built upon.
+* * Dependency: FR1, FR2
+* User level and stats
+* * FR6
+* * Description: The user’s level will determine many of their stats, as their stats improve as their level grows. Stats will include things like strength and max health. Defeating enemies, clearing stages, and unlocking achievements will all allow the user to gain xp (experience points) and then level up, allowing them to progress in the game. All of the information related to the user’s current level, their xp, and their other stats will be stored using the database and will be account specific.
+* * Dependency: FR5
+* Stages
+* * FR7
+* * Description: Stages will be what the user goes through to progress through the game. They will encounter enemies to be defeated which will give them xp and other items to get further in the game. The enemies encountered will be random, with a table of enemies to choose from being stored in the database. The possible item drops and end of stage rewards will also be stored in the database.
+* * Dependency: FR6
+* Items
+* * FR8
+* * Description: Items can be earned by players in a variety of ways, whether it be defeating a monster, clearing a stage, or unlocking an achievement. These items can be broken down into categories, such as weapons, armor, or power-ups. They will be account-bound and stored in the database where the account information is held. The database will also be used to track what items the player currently has equipped at a given time.
+* * Dependency: FR5
+* Item shop
+* * FR9
+* * Description: The item shop will serve the function of allowing the user to use currency to buy new items or upgrades to existing items. The shop will be implemented to progress with the user, so that more powerful gear will be available when the user becomes more powerful. The available items in the shop will be stored in the database and will be account-based.
+* * Dependency: FR8
+* Achievements
+* * FR10
+* * Description: Achievements can be earned by players for reaching certain milestones or accomplishing certain goals. These will be account-bound and may provide users with exclusive items or an xp boost. These achievements will be stored in the database as well as the user’s progress on each achievement.
+* * Dependency: FR5
 * Friend System
+* * FR11
+* * Description: Registered users will have the ability to add one another to their friend’s lists. This will allow for players to see each other’s progress, participate in activities together to give a bonus to their progress, and maybe even trade items.
+* * Dependency: FR2, FR5
+
 ## Technology
 ### Android App:
 Kotlin <br />
