@@ -105,8 +105,6 @@ Javascript<br />
 CSS <br />
 HTML<br />
 ### Backend:
-PHP?<br />
-MongoDB?<br />
-Express/Node?<br />
+MongoDB
 
 
