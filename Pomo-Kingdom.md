@@ -19,7 +19,7 @@ List of Key Features:
 ##  Description
 
 ### 2.1 Components:
-The three main components of this project are the database, the web application client, and the android application client. Both the web and android apps will connect to the same database. The web and android apps will be very similar in design, just built for each platform.
+The three main components of this project are the database, the web application client, and the android application client. Both the web and android apps will connect to the same database. The web and android apps will have the same functionality.
 
 ### 2.2 Database:
 We will be creating this database using MongoDB. The database is what will store the user’s information. This includes the user’s username and password, preferred settings, items and achievements received, the user’s current experience level, and other statistics as we see fit. It will also store all the different possible items and achievements that the user can get but have not gotten yet. When the user logs in, the database will be used to verify the credentials are the same as the ones stored in the database.
