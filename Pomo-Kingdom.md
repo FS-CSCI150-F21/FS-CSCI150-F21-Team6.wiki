@@ -35,7 +35,7 @@ The clients will be the website that we create and the android app. Both of thes
    * Dependency: N/A
 * Main Page with Timer
    * UIReq2
-   * Description: Once the user has logged in they can now be presented with the “main” page where they can start the pomodoro timer to begin “questing”
+   * Description: Once the user has logged in they can now be presented with the “main” page where they can start the pomodoro timer to begin “questing”. Also they will see their avatar and the tasks they need to complete in an organized manner.
    * Dependency: UIReq1
 * Settings Page
    * UIReq3
