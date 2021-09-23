@@ -29,12 +29,26 @@ The clients will be the website that we create and the android app. Both of thes
 
 ## Requirements
 ### UI: 
-* User Registration Page
-* User Login Page
+* User Registration/Login Page
+   * UIReq1
+   * Description: Once the user has accessed the web page they will be prompted with a registration or log in screen, they need to be logged in or registered to view their character/use the timer.
+   * Dependency: N/A
 * Main Page with Timer
+   * UIReq2
+   * Description: Once the user has logged in they can now be presented with the “main” page where they can start the pomodoro timer to begin “questing”
+   * Dependency: UIReq1
 * Settings Page
+   * UIReq3
+   * Description: Once the user is logged in and on the main page they will be able to navigate to the settings page (pop-up) where they can adjust various settings.
+   * Dependency: UIReq1, UIReq2
 * Character Stats Page
-* Items/Achievements Page
+   * UIReq4
+   * Description: Once the user is logged in and on the main page they will be able to navigate to a character stats page, where the stats of their character will be shown to them.
+   * Dependency: UIReq1, UIReq2
+* Inventory Page
+   * UIReq5
+   * Description: Once the user is logged in and on the main page the user can access their characters inventory and equip/unequip 
+   * Dependency:
 ### Functional:
 * Database
   * FR1
