@@ -14,6 +14,7 @@ List of Key Features:
 * Gain experience and level up as you use the app more. Gain Achievements/Items for reaching different levels
 * Database that stores all of this data(account info, items gained, etc.)
 * Having the front-end as both a web app and an android app
+* Access real-time reports showing how much time you have spent on working on your tasks 
 
 
 ##  Description
