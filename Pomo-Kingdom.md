@@ -37,9 +37,21 @@ The clients will be the website that we create and the android app. Both of thes
 * Items/Achievements Page
 ### Functional:
 * Database
+  * FR1
+  * Description: The database is used to store the data used by the software. The database will store user accounts info such as user login info, timer settings, character progression and friends list.
+  * Dependency: N/A
 * User Registration
+  * FR2
+  * Description: The user will be able to create a new profile by providing a user name and password.
+  * Dependency: FR1
 * User Login
-* Pomo Timer
+  * FR3
+  * Description: The user can access an already created account by providing the username and password created during the registration process. User names and passwords will be checked against database in order to access individual accounts.
+  * Dependency: FR1
+* Edit timer
+  * FR4
+  * Description: Allows the user to set the interval, small break and large break times used in for the software.
+  * Dependency: FR1
 * User Avatar
   * FR5
   * Description: The user avatar includes all of the game-related components of the user’s profile. This would include the user’s level, health, inventory, equipped gear, achievement progress, and more. The database will be used to store all of this information, and everything will be account-bound. The user avatar is essentially the foundation on which many of the game mechanics will be built upon.
