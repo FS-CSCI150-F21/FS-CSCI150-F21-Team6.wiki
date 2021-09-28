@@ -65,7 +65,7 @@ The clients will be the website that we create and the android app. Both of thes
   * Dependency: FR1
 * Edit timer
   * FR4
-  * Description: Allows the user to set the interval, small break and large break times used in for the software.
+  * Description: Allows the user to set the interval, small break, and large break times used in the software.
   * Dependency: FR1
 * User Avatar
   * FR5
