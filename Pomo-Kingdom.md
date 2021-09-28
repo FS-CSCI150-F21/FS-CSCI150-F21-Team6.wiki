@@ -49,7 +49,7 @@ The clients will be the website that we create and the android app. Both of thes
 * Inventory Page
    * UIReq5
    * Description: Once the user is logged in and on the main page, the user can access their characters inventory and equip/unequip 
-   * Dependency:
+   * Dependency: UIReq1, UIReq2
 ### Functional:
 * Database
   * FR1
