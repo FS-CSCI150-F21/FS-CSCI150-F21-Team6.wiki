@@ -73,7 +73,7 @@ The clients will be the website that we create and the android app. Both of thes
   * Dependency: FR1, FR2
 * User level and stats
   * FR6
-  * Description: The user’s level will determine many of their stats, as their stats improve as their level grows. Stats will include things like strength and max health. Defeating enemies, clearing stages, and unlocking achievements will all allow the user to gain xp (experience points) and then level up, allowing them to progress in the game. All of the information related to the user’s current level, their xp, and their other stats will be stored using the database and will be account specific.
+  * Description: The user’s level will determine many of their stats, their stats improve as their level grows. Stats will include things like strength and max health. Defeating enemies, clearing stages, and unlocking achievements will all allow the user to gain xp (experience points) and then level up, allowing them to progress in the game. All of the information related to the user’s current level, their xp, and their other stats will be stored using the database and will be account specific.
   * Dependency: FR5
 * Stages
   * FR7
