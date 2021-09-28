@@ -57,11 +57,11 @@ The clients will be the website that we create and the android app. Both of thes
   * Dependency: N/A
 * User Registration
   * FR2
-  * Description: The user will be able to create a new profile by providing a user name and password.
+  * Description: The user will be able to create a new profile by providing a username and password.
   * Dependency: FR1
 * User Login
   * FR3
-  * Description: The user can access an already created account by providing the username and password created during the registration process. User names and passwords will be checked against database in order to access individual accounts.
+  * Description: The user can access an already created account by providing the username and password created during the registration process. Usernames and passwords will be checked against database in order to access individual accounts.
   * Dependency: FR1
 * Edit timer
   * FR4
