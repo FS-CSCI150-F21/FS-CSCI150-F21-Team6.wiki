@@ -40,11 +40,11 @@ The clients will be the website that we create and the android app. Both of thes
    * Dependency: UIReq1
 * Settings Page
    * UIReq3
-   * Description: Once the user is logged in and on the main page they will be able to navigate to the settings page (pop-up) where they can adjust various settings.
+   * Description: Once the user is logged in and on the main page, they will be able to navigate to the settings page (pop-up) where they can adjust various settings.
    * Dependency: UIReq1, UIReq2
 * Character Stats Page
    * UIReq4
-   * Description: Once the user is logged in and on the main page they will be able to navigate to a character stats page, where the stats of their character will be shown to them.
+   * Description: Once the user is logged in and on the main page, they will be able to navigate to a character stats page, where the stats of their character will be shown to them.
    * Dependency: UIReq1, UIReq2
 * Inventory Page
    * UIReq5
