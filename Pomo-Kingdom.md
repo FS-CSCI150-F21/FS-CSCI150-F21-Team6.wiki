@@ -95,6 +95,10 @@ The clients will be the website that we create and the android app. Both of thes
   * FR11
   * Description: Registered users will have the ability to add one another to their friend’s lists. This will allow for players to see each other’s progress, participate in activities together to give a bonus to their progress, and maybe even trade items.
   * Dependency: FR2, FR5
+* User Logout
+  * FR12
+  * Description: This will allow users to logout the current account.
+  * FR1, FR2
 
 ## Technology
 ### Android App:
