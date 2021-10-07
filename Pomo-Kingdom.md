@@ -32,7 +32,7 @@ The clients will be the website that we create and the android app. Both of thes
 ### UI: 
 * User Registration/Login Page
    * UIReq1
-   * Description: Once the user has accessed the web page they will be prompted with a registration or log in screen, they need to be logged in or registered to view their character/use the timer.
+   * Description: Once the user has accessed the web page or android app they will be prompted with a registration or log in screen, they need to be logged in or registered to view their character/use the timer.
    * Dependency: N/A
 * Main Page with Timer
    * UIReq2
