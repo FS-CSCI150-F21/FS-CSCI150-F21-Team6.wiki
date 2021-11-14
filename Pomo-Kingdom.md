@@ -100,6 +100,11 @@ The clients will be the website that we create and the android app. Both of thes
   * Description: This will allow users to logout the current account.
   * FR1, FR2
 
+##  Diagrams
+### Wireframes:
+### Class:
+### Sequence:
+
 ## Technology
 ### Android App:
 Kotlin <br />
