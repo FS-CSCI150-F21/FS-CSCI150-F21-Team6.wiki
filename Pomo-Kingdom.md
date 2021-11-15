@@ -102,7 +102,9 @@ The clients will be the website that we create and the android app. Both of thes
 
 ##  Diagrams
 ### Wireframes:
+
 ### Class:
+![Class Diagram](https://drive.google.com/file/d/1ZkU2FRE3UWvu89b5NWrC-OnAo5OQgvwq/view?usp=sharing)
 ### Sequence:
 
 ## Technology
