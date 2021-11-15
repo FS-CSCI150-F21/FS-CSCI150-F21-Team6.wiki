@@ -102,10 +102,13 @@ The clients will be the website that we create and the android app. Both of thes
 
 ##  Diagrams
 ### Wireframes:
-
+[Wireframes](https://drive.google.com/file/d/15ZQurmmWqgawVav0Wg0U42e-UAD9u2b1/view?usp=sharing)
 ### Class:
-![Class Diagram](https://drive.google.com/file/d/1ZkU2FRE3UWvu89b5NWrC-OnAo5OQgvwq/view?usp=sharing)
+[Class Diagram](https://drive.google.com/file/d/1ZkU2FRE3UWvu89b5NWrC-OnAo5OQgvwq/view?usp=sharing)
 ### Sequence:
+[Login](https://drive.google.com/file/d/1s2fw_ZmT0wpH4JfQavEKgcFDQHQxFVdY/view?usp=sharing)
+[Purchasing Items](https://drive.google.com/file/d/1s2fw_ZmT0wpH4JfQavEKgcFDQHQxFVdY/view?usp=sharing)
+[Friends List](https://drive.google.com/file/d/1_DTYH8D9zTT2qnk_9fchkupj0TmzPshM/view?usp=sharing)
 
 ## Technology
 ### Android App:
