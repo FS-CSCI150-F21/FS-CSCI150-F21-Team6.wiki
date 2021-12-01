@@ -97,7 +97,9 @@ The clients will be the website that we create and the android app. Both of thes
 * Security
   * NF2
   * Description: Every password that is saved into the database is automatically encrypted by the server. 
-
+* Adaptability (Android App
+  * NF3
+  * Description: When the android app is run, it should be able to accommodate any android screen size.
 ##  4. Diagrams
 ### 4.1 Wireframes:
 * [Wireframes](https://drive.google.com/file/d/15ZQurmmWqgawVav0Wg0U42e-UAD9u2b1/view?usp=sharing)
