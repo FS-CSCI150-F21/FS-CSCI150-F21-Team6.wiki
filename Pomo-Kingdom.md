@@ -1,11 +1,10 @@
 _The Pomodoro technique is a productivity technique used to break up focused work into timed intervals. 
 <br /> Pomo Kingdom aims to reward these focused intervals with commonly found RPG game elements._
-## Introduction 
-### Purpose:
+## 1. Introduction 
+### 1.1 Purpose:
 Pomo Kingdom is a timer that combines the Pomodoro technique with RPG elements to make focused learning more fun and interactive. The purpose of this wiki is to function as an information document of requirements in the development of Pomo Kingdom. The requirements later described in the wiki help create priorities and act as milestones during the development of the software.
-### Scope:
+### 1.2 Scope:
 The Pomo Kingdom will be an android app and web application to help users manage their tasks and encourage the user to work with the time they have rather than against it. In addition, the user will be able to access real-time reports showing how much time they have spent working on each task/subject, the amounts of tasks completed, and the total hours of task working for each day and month. Users will also be able to add one another to their friend's lists to track each other's progress. The web and Android applications will be aesthetic and easy-to-use to inspire users to focus and complete their tasks.
-### Definitions:
 
 List of Key Features:
 
@@ -17,7 +16,7 @@ List of Key Features:
 * Access real-time reports showing how much time you have spent working on your tasks 
 
 
-##  Description
+##  2. Description
 
 ### 2.1 Components:
 The three main components of this project are the database, the web application client, and the android application client. Both the web and android apps will connect to the same database. The web and android apps will have the same functionality in general.
@@ -28,8 +27,8 @@ We will be creating this database using MongoDB to store the user’s informatio
 ### 2.3 Clients(Web and Android app):
 The clients will be the website that we create and the android app. Both of these applications will connect to the database. Once the user is logged in, the client will retrieve their data from the database and then let the user use different features of the app such as the Pomodoro timer, user avatar, user level, user stats, item shop, achievements, and the friend system. The client can update the user’s information based on events in the client and can then send this updated information to the database. There are no functional differences between the web and android app, only UX changes to match the platform.
 
-## Requirements
-### UI: 
+## 3. Requirements
+### 3.1 UI: 
 * User Registration/Login Page
    * UIReq1
    * Description: Once the user has accessed the web page or android app they will be prompted with a registration or log in screen, they need to be logged in or registered to view their character/use the timer.
@@ -50,7 +49,7 @@ The clients will be the website that we create and the android app. Both of thes
    * UIReq5
    * Description: Once the user is logged in and on the main page, the user can access their characters inventory and equip/unequip 
    * Dependency: UIReq1, UIReq2
-### Functional:
+### 3.2 Functional:
 * Database
   * FR1
   * Description: The database is used to store the data used by the software. The database will store user accounts info such as user login info, timer settings, character progression and friends list.
@@ -75,37 +74,36 @@ The clients will be the website that we create and the android app. Both of thes
   * FR6
   * Description: The user’s level will determine many of their stats, their stats improve as their level grows. Stats will include things like strength and max health. Defeating enemies, clearing stages, and unlocking achievements will allow the user to gain xp (experience points) and then level up, allowing them to progress in the game. All of the information related to the user’s current level, their xp, and their other stats will be stored using the database and will be account specific.
   * Dependency: FR5
-* Stages
-  * FR7
-  * Description: Stages will be what the user goes through to progress through the game. They will encounter enemies to be defeated which will give them xp and other items to get further in the game. The enemies encountered will be random, with a table of enemies to choose from being stored in the database. The possible item drops and end of stage rewards will also be stored in the database.
-  * Dependency: FR6
 * Items
-  * FR8
+  * FR7
   * Description: Items can be earned by players in a variety of ways, whether it be defeating a monster, clearing a stage, or unlocking an achievement. These items can be broken down into categories, such as weapons, armor, or power-ups. They will be account-bound and stored in the database where the account information is held. The database will also be used to track what items the player currently has equipped at a given time.
   * Dependency: FR5
 * Item shop
-  * FR9
+  * FR8
   * Description: The item shop will serve the function of allowing the user to use currency to buy new items or upgrades to existing items. The shop will be implemented to progress with the user, so that more powerful gear will be available when the user becomes more powerful. The available items in the shop will be stored in the database and will be account-based.
-  * Dependency: FR8
-* Achievements
-  * FR10
-  * Description: Achievements can be earned by players for reaching certain milestones or accomplishing certain goals. These will be account-bound and may provide users with exclusive items or an xp boost. These achievements will be stored in the database as well as the user’s progress on each achievement.
-  * Dependency: FR5
+  * Dependency: FR7
 * Friend System
-  * FR11
+  * FR9
   * Description: Registered users will have the ability to add one another to their friend’s lists. This will allow for players to see each other’s progress, participate in activities together to give a bonus to their progress, and maybe even trade items.
   * Dependency: FR2, FR5
 * User Logout
-  * FR12
+  * FR10
   * Description: This will allow users to logout the current account.
   * FR1, FR2
+### 3.3 Non-Functional: 
+* Authentication
+  * NF1
+  * Description: During registration every user creates a unique username and password. During the login process, entered user name and password must match what is saved into database to gain access into individual accounts.
+* Security
+  * NF2
+  * Description: Every password that is saved into the database is automatically encrypted by the server. 
 
-##  Diagrams
-### Wireframes:
+##  4. Diagrams
+### 4.1 Wireframes:
 * [Wireframes](https://drive.google.com/file/d/15ZQurmmWqgawVav0Wg0U42e-UAD9u2b1/view?usp=sharing)
-### Class:
+### 4.2 Class:
 * [Class Diagram](https://drive.google.com/file/d/1ZkU2FRE3UWvu89b5NWrC-OnAo5OQgvwq/view?usp=sharing)
-### Sequence:
+### 4.3 Sequence:
 * [Login](https://drive.google.com/file/d/1s2fw_ZmT0wpH4JfQavEKgcFDQHQxFVdY/view?usp=sharing)
 * [Purchasing Items](https://drive.google.com/file/d/1s2fw_ZmT0wpH4JfQavEKgcFDQHQxFVdY/view?usp=sharing)
 * [Friends List](https://drive.google.com/file/d/1_DTYH8D9zTT2qnk_9fchkupj0TmzPshM/view?usp=sharing)
