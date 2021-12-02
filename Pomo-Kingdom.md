@@ -105,7 +105,7 @@ The clients will be the website that we create and the android app. Both of thes
 * [Class Diagram](https://drive.google.com/file/d/1ZkU2FRE3UWvu89b5NWrC-OnAo5OQgvwq/view?usp=sharing)
 ### 4.3 Sequence:
 * [Login](https://drive.google.com/file/d/1s2fw_ZmT0wpH4JfQavEKgcFDQHQxFVdY/view?usp=sharing)
-* [Purchasing Items](https://drive.google.com/file/d/1s2fw_ZmT0wpH4JfQavEKgcFDQHQxFVdY/view?usp=sharing)
+* [Purchasing Items](https://drive.google.com/file/d/17SoYUje_cAQCXvlEb0jUcoMQt3SRtJVo/view?usp=sharing)
 * [Friends List](https://drive.google.com/file/d/1_DTYH8D9zTT2qnk_9fchkupj0TmzPshM/view?usp=sharing)
 
 ## Technology
