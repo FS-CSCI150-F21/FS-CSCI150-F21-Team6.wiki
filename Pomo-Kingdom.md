@@ -18,7 +18,7 @@ List of Key Features:
 ##  2. Description
 
 ### 2.1 Project Architecture
-This project follows the client-server architecture model. The four main components of this project are the web application client, the android application client, the server, and the database. Both the web and android apps will connect to the same server, connecting both to the same database as well. The web and android apps will have the same functionality in general.
+This project follows the client-server architecture model. The four main components of this project are the web application client, the android application client, the server, and the database. Both the web and android apps will connect to the same server, connecting both to the same database as well. The web and android apps will have the same functionality in general. Shown below is an image depicting the top-level architecture of the project including all four main components.
 
 ![](https://i.imgur.com/6Sq23EL.png)
 
