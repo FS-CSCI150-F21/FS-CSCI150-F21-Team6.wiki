@@ -99,7 +99,7 @@ We will be creating this database using MongoDB to store the user’s informatio
   * Description: Every password that is saved into the database is automatically encrypted by the server. 
 * Adaptability (Android App)
   * NF3
-  * Description: When the android app is run, it should be able to accommodate any android screen size.
+  * Description: When the android app is run, it should be able to accommodate any Android screen size.
 ##  4. Diagrams
 ### 4.1 Wireframes:
 * [Wireframes](https://drive.google.com/file/d/15ZQurmmWqgawVav0Wg0U42e-UAD9u2b1/view?usp=sharing)
