@@ -103,9 +103,14 @@ We will be creating this database using MongoDB to store the user’s informatio
 ##  4. Diagrams
 ### 4.1 Wireframes
 * [Wireframes](https://drive.google.com/file/d/15ZQurmmWqgawVav0Wg0U42e-UAD9u2b1/view?usp=sharing)
-### 4.2 Class Architecture
+### 4.2 Use-Case Diagrams
+* [Character Management](https://drive.google.com/file/d/1O5o-_1f_gyFS2VliUHw-ov9UhXQAKAiJ/view?usp=sharing)
+* [Friends System](https://drive.google.com/file/d/11piN0gVF9w7ngw9i-jp3a_sTCRMXjOcr/view?usp=sharing)
+* [Login](https://drive.google.com/file/d/1wAn-Pu6h9CJXL_SW0gB1kM_79prRpNqw/view?usp=sharing)
+* [Timer](https://drive.google.com/file/d/1fyxQgitbYy3_uyuDOM_BMioWc8-skHoB/view?usp=sharing)
+### 4.3 Class Architecture
 * [Class Diagram](https://drive.google.com/file/d/1gYw-LoD0sC40uqZNzTRGlZyHzF78JBnm/view?usp=sharing)
-### 4.3 Sequence Diagrams
+### 4.4 Sequence Diagrams
 * [User Login](https://drive.google.com/file/d/1s2fw_ZmT0wpH4JfQavEKgcFDQHQxFVdY/view?usp=sharing)
 * [Item Shop](https://drive.google.com/file/d/17SoYUje_cAQCXvlEb0jUcoMQt3SRtJVo/view?usp=sharing)
 * [Friends List](https://drive.google.com/file/d/1_DTYH8D9zTT2qnk_9fchkupj0TmzPshM/view?usp=sharing)
