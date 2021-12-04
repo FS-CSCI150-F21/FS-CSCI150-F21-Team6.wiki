@@ -8,10 +8,11 @@ The Pomo Kingdom will be an android app and web application to help users manage
 
 List of Key Features:
 
-* Pomodoro Timer with the ability to change the time for intervals
-* Account login that saves your progress
-* Gain experience and level up as you use the app more. Gain Achievements/Items for reaching different levels
-* Database that stores all of this data(account info, items gained, etc.)
+* Pomodoro Timer with the ability to change the time for intervals and the current task
+* Account login that saves user progress
+* User gains experience and levels up as they use the timer more
+* User gains items to match their progression
+* Database that stores all of this data (account info, items gained, etc.)
 * Having the front-end as both a web app and an android app
 
 ##  2. Description
