@@ -106,7 +106,7 @@ We will be creating this database using MongoDB to store the user’s informatio
 ### 4.2 Use-Case Diagrams
 * [Character Management](https://drive.google.com/file/d/1O5o-_1f_gyFS2VliUHw-ov9UhXQAKAiJ/view?usp=sharing)
 * [Friends System](https://drive.google.com/file/d/11piN0gVF9w7ngw9i-jp3a_sTCRMXjOcr/view?usp=sharing)
-* [Login](https://drive.google.com/file/d/1wAn-Pu6h9CJXL_SW0gB1kM_79prRpNqw/view?usp=sharing)
+* [Login](https://drive.google.com/file/d/1RxxwvB0Twf8GJJfW6fJxtGvmk3TA2i4F/view?usp=sharing)
 * [Timer](https://drive.google.com/file/d/1fyxQgitbYy3_uyuDOM_BMioWc8-skHoB/view?usp=sharing)
 ### 4.3 Class Architecture
 * [Class Diagram](https://drive.google.com/file/d/1gYw-LoD0sC40uqZNzTRGlZyHzF78JBnm/view?usp=sharing)
