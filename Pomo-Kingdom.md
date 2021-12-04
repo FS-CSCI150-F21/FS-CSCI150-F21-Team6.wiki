@@ -31,21 +31,17 @@ The clients will be the website that we create and the android app. Both of thes
    * UIReq1
    * Description: Once the user has accessed the web page or android app they will be prompted with a registration or log in screen, they need to be logged in or registered to view their character/use the timer.
    * Dependency: N/A
-* Main Page with Timer
+* Main Page with Timer and Character
    * UIReq2
-   * Description: Once the user has logged in they can now be presented with the “main” page where they can start the pomodoro timer to begin “questing”. Also they will see their avatar and the tasks they need to complete in an organized manner.
+   * Description: Once the user has logged in they can now be presented with the main page where they can start the Pomodoro timer to begin questing. They will also see their avatar with their character's stats along with the tasks they have made which they can select from. On the app, the timer and character have their own separate pages due to the limited space available on phone screens.
    * Dependency: UIReq1
-* Settings Page
+* Friends Page
    * UIReq3
-   * Description: Once the user is logged in and on the main page, they will be able to navigate to the settings page (pop-up) where they can adjust various settings.
+   * Description: Once the user is logged in and on the main page, they will be able to navigate to their list of friends, of which they can add or remove, as well as view their friends' profiles.
    * Dependency: UIReq1, UIReq2
-* Character Stats Page
+* Item Shop Page
    * UIReq4
-   * Description: Once the user is logged in and on the main page, they will be able to navigate to a character stats page, where the stats of their character will be shown to them.
-   * Dependency: UIReq1, UIReq2
-* Inventory Page
-   * UIReq5
-   * Description: Once the user is logged in and on the main page, the user can access their characters inventory and equip/unequip 
+   * Description: Once the user is logged in and on the main page, they will be able to navigate to an item shop, which will allow the player to spend the gold they have earned on items, which for the time being are only cosmetic. On the webpage, the character avatar and equipped items will also be shown, but for the app, only the item shop will be shown, as the app has a dedicated character page as described in the "Main Page with Timer and Character" UI requirement.
    * Dependency: UIReq1, UIReq2
 ### 3.2 Functional:
 * Database
@@ -54,11 +50,11 @@ The clients will be the website that we create and the android app. Both of thes
   * Dependency: N/A
 * User Registration
   * FR2
-  * Description: The user will be able to create a new profile by providing a username and password.
+  * Description: The user will be able to create a new profile by providing a username and password. Following our non-functional requirements of security and authentication, the password will be encrypted in the backend before being stored in the database.
   * Dependency: FR1
 * User Login
   * FR3
-  * Description: The user can access an already created account by providing the username and password created during the registration process. Usernames and passwords will be checked against the database in order to access individual accounts.
+  * Description: The user can access an already created account by providing the username and password created during the registration process. Usernames and passwords will be checked against the database in order to access individual accounts. Following our non-functional requirements of security and authentication, secure authentication will be used to check the input password against the encrypted password stored in the database.
   * Dependency: FR1
 * Edit timer
   * FR4
@@ -70,15 +66,15 @@ The clients will be the website that we create and the android app. Both of thes
   * Dependency: FR1, FR2
 * User level and stats
   * FR6
-  * Description: The user’s level will determine many of their stats, their stats improve as their level grows. Stats will include things like strength and max health. Defeating enemies, clearing stages, and unlocking achievements will allow the user to gain xp (experience points) and then level up, allowing them to progress in the game. All of the information related to the user’s current level, their xp, and their other stats will be stored using the database and will be account specific.
+  * Description: The user’s level will determine many of their stats, their stats improve as their level grows. For the time being, the stats available are just the character HP and gold, with the plan to maybe implement more complex game mechanics involving stats like strength and defense in the future. Progressing by completing tasks on the Pomo timer will allow the user to gain XP (experience points) and then level up, allowing them to progress in the game. All of the information related to the user’s current level, their XP, and their other stats will be stored using the database and will be account specific.
   * Dependency: FR5
 * Items
   * FR7
-  * Description: Items can be earned by players in a variety of ways, whether it be defeating a monster, clearing a stage, or unlocking an achievement. These items can be broken down into categories, such as weapons, armor, or power-ups. They will be account-bound and stored in the database where the account information is held. The database will also be used to track what items the player currently has equipped at a given time.
+  * Description: Items can be earned by players in a variety of ways, such as completing a task or purchasing in the item shop. These items can be broken down into categories, such as weapons, shields, or armor. They will be account-bound and stored in the database where the account information is held. The database will also be used to track what items the player currently has equipped at a given time.
   * Dependency: FR5
 * Item shop
   * FR8
-  * Description: The item shop will serve the function of allowing the user to use currency to buy new items or upgrades to existing items. The shop will be implemented to progress with the user, so that more powerful gear will be available when the user becomes more powerful. The available items in the shop will be stored in the database and will be account-based.
+  * Description: The item shop will serve the function of allowing the user to use currency to buy new items or upgrades to existing items. The shop will be implemented to progress with the user, so that more powerful gear will be available when the user becomes more powerful. The available items in the shop will be stored in the database and will be account-based. For the time being, items are only cosmetic, with the plan being to give them stat bonuses in the future if this project continues.
   * Dependency: FR7
 * Friend System
   * FR9
@@ -86,7 +82,7 @@ The clients will be the website that we create and the android app. Both of thes
   * Dependency: FR2, FR5
 * User Logout
   * FR10
-  * Description: This will allow users to logout the current account.
+  * Description: This will allow users to logout the current account. After logging out, the user will no longer have any sort of access to the account which they were just logged in to, and they will be able to log back in at any point in time so long as they use the proper name and password.
   * FR1, FR2
 ### 3.3 Non-Functional: 
 * Authentication
@@ -95,7 +91,7 @@ The clients will be the website that we create and the android app. Both of thes
 * Security
   * NF2
   * Description: Every password that is saved into the database is automatically encrypted by the server. 
-* Adaptability (Android App
+* Adaptability (Android App)
   * NF3
   * Description: When the android app is run, it should be able to accommodate any android screen size.
 ##  4. Diagrams
@@ -110,15 +106,17 @@ The clients will be the website that we create and the android app. Both of thes
 
 ## Technology
 ### Android App:
-Kotlin <br />
+Kotlin<br/>
 Android Studio
 ### Web App:
-React <br />
-Javascript<br />
-CSS <br />
-HTML<br />
+React<br/>
+Express<br/>
+NodeJS<br/>
+Javascript<br/>
+CSS<br/>
+HTML<br/>
 ### Backend:
-MongoDB Realm <br />
+MongoDB Realm<br/>
 MongoDB Atlas
 
 
