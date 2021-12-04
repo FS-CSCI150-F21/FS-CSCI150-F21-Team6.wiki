@@ -104,7 +104,7 @@ We will be creating this database using MongoDB to store the user’s informatio
 ### 4.1 Wireframes:
 * [Wireframes](https://drive.google.com/file/d/15ZQurmmWqgawVav0Wg0U42e-UAD9u2b1/view?usp=sharing)
 ### 4.2 Class:
-* [Class Diagram](https://drive.google.com/file/d/1ZkU2FRE3UWvu89b5NWrC-OnAo5OQgvwq/view?usp=sharing)
+* [Class Diagram](https://drive.google.com/file/d/1gYw-LoD0sC40uqZNzTRGlZyHzF78JBnm/view?usp=sharing)
 ### 4.3 Sequence:
 * [Login](https://drive.google.com/file/d/1s2fw_ZmT0wpH4JfQavEKgcFDQHQxFVdY/view?usp=sharing)
 * [Purchasing Items](https://drive.google.com/file/d/17SoYUje_cAQCXvlEb0jUcoMQt3SRtJVo/view?usp=sharing)
