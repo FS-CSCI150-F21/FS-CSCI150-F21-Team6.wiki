@@ -20,7 +20,7 @@ List of Key Features:
 ### 2.1 Project Architecture
 This project follows the client-server architecture model. The four main components of this project are the web application client, the android application client, the server, and the database. Both the web and android apps will connect to the same server, connecting both to the same database as well. The web and android apps will have the same functionality in general.
 
-![](https://imgur.com/d4y0PJT)
+![](https://i.imgur.com/d4y0PJT.png)
 
 ### 2.2 Web and Android Clients
 The clients will be the website that we create and the android app. Both of these applications will connect to the database. Once the user is logged in, the client will retrieve their data from the database and then let the user use different features of the app such as the Pomodoro timer, user avatar, user level, user stats, item shop, and the friend system. The client can update the user’s information based on events in the client and can then send this updated information to the database. There are no functional differences between the web and android app, only UX changes to match the platform.
