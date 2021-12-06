@@ -102,7 +102,8 @@ We will be creating this database using MongoDB to store the user’s informatio
   * Description: When the android app is run, it should be able to accommodate any Android screen size.
 ##  4. Diagrams
 ### 4.1 Wireframes
-* [Wireframes](https://drive.google.com/file/d/15ZQurmmWqgawVav0Wg0U42e-UAD9u2b1/view?usp=sharing)
+* [Webpage App Wireframe](https://drive.google.com/file/d/1VPXfKjEXOIlUU5ZBc6NMOw1fQYT5YXTl/view?usp=sharing)
+* [Android App Wireframe](https://drive.google.com/file/d/1eK9oSlW_3zFRUE0FdkDl7RdsNyGOHXS4/view?usp=sharing)
 ### 4.2 Use-Case Diagrams
 * [Character Management](https://drive.google.com/file/d/1O5o-_1f_gyFS2VliUHw-ov9UhXQAKAiJ/view?usp=sharing)
 * [Friends System](https://drive.google.com/file/d/11piN0gVF9w7ngw9i-jp3a_sTCRMXjOcr/view?usp=sharing)
