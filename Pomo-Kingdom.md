@@ -127,7 +127,6 @@ Javascript<br/>
 CSS<br/>
 HTML<br/>
 ### Backend:
-MongoDB Realm<br/>
-MongoDB Atlas
+MongoDB
 
 
